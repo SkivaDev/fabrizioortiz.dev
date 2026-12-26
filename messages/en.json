@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Fabrizio Ortiz | Full-Stack Developer",
-    "description": "Junior Software Engineer specialized in full-stack development with TypeScript, NestJS and Next.js. I build scalable and modern web solutions."
+    "description": "Junior Software Engineer, full-stack development with TypeScript, NestJS and Next.js. Internship at DigiMedia and a personal system in production."
   },
   "nav": {
     "about": "About",
@@ -14,7 +14,7 @@
     "greeting": "Hi, I'm",
     "name": "Fabrizio Ortiz",
     "title": "Full-Stack Developer",
-    "description": "Software Engineer specialized in building modern, scalable and high-performance web applications with TypeScript, NestJS and Next.js.",
+    "description": "Software Engineer who builds web applications end to end with TypeScript, NestJS and Next.js.",
     "cta": {
       "projects": "View Projects",
       "contact": "Contact Me",
@@ -23,9 +23,10 @@
   },
   "about": {
     "title": "About Me",
-    "paragraph1": "I'm a Junior Software Engineer with over 2 years of experience in full-stack application development. I'm passionate about creating web solutions that not only work well but also deliver an exceptional user experience.",
-    "paragraph2": "I've built complete projects that integrate secure authentication, relational databases, processing queues, cloud storage, and modern frontends with React. My focus is on developing scalable, well-structured solutions with clean code.",
-    "paragraph3": "I'm currently seeking my first job as a Junior Full-Stack Developer, where I can continue growing professionally and deliver value from day one."
+    "paragraph1": "I'm a Software Engineer with a bachelor's degree from UTP. During my internship at DigiMedia I fixed website bugs, deployed changes to staging and fully redesigned the company's site.",
+    "paragraph2": "I also built Clinica Peru, a medical appointment system that is live and ready to try: secure authentication, relational database, processing queues, cloud file storage and a React frontend.",
+    "paragraph3": "I'm looking for my first job as a Junior Full-Stack Developer, available immediately to contribute from day one and keep growing.",
+    "internshipLabel": "Internship"
   },
   "projects": {
     "title": "Featured Projects",
@@ -41,10 +42,10 @@
         "features": [
           "Modular backend with 20+ NestJS modules",
           "Robust authentication with JWT and Refresh Tokens",
-          "PostgreSQL + Prisma ORM with 13 entities",
+          "PostgreSQL + Prisma ORM with 15 entities",
           "Asynchronous system with BullMQ + Redis",
           "Storage with AWS S3",
-          "Frontend with Next.js 15 + React 19"
+          "Frontend with Next.js 16 + React 19"
         ]
       },
       "corredor": {
@@ -91,18 +92,31 @@
   "experience": {
     "title": "Experience",
     "subtitle": "My professional and academic journey",
-    "projectsTitle": "Projects",
+    "projectsTitle": "Experience & Projects",
     "languages": {
       "title": "Languages",
       "spanish": "Spanish",
       "spanishLevel": "Native",
       "english": "English",
-      "englishLevel": "Advanced Technical"
+      "englishLevel": "B1 · TOEIC certified"
     },
     "items": {
+      "digimedia": {
+        "role": "Web Developer (Intern)",
+        "company": "DigiMedia (Neonhouseled S.A.C.)",
+        "period": "May 2026 - Sep 2026",
+        "type": "Internship",
+        "bullets": {
+          "0": "Fully redesigned digimedia-marketing.com.",
+          "1": "Fixed frontend bugs and supported backend work.",
+          "2": "Merged team branches and deployed to staging on Heroku.",
+          "3": "Kept the n8n chatbot connections running (Facebook, Instagram and web).",
+          "4": "Optimized image and asset format and size."
+        }
+      },
       "clinica": {
-        "role": "Full Stack Developer & Architect",
-        "company": "Clinica_Peru",
+        "role": "Full Stack Developer",
+        "company": "Clinica Peru",
         "period": "Aug 2025 - Dec 2025",
         "type": "Personal Project"
       },
@@ -128,9 +142,9 @@
     "education": {
       "title": "Education",
       "utp": {
-        "degree": "Software Engineering",
+        "degree": "Bachelor in Software Engineering",
         "institution": "Universidad Tecnológica del Perú",
-        "period": "2021 - 2025"
+        "period": "2021 - 2026"
       },
       "platzi": {
         "degree": "Web Developer",
@@ -141,7 +155,7 @@
   },
   "skills": {
     "title": "Skills",
-    "subtitle": "Technologies and tools I master",
+    "subtitle": "Technologies and tools I work with",
     "categories": {
       "languages": "Programming Languages",
       "frontend": "Frontend",
