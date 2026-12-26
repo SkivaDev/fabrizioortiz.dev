@@ -11,7 +11,7 @@ const highlights = [
   { icon: Code2, label: "Frontend", value: "React, Next.js" },
   { icon: Server, label: "Backend", value: "NestJS, Node.js" },
   { icon: Cloud, label: "Cloud", value: "AWS, Docker" },
-  { icon: Sparkles, label: "Experience", value: "2+ años" },
+  { icon: Sparkles, label: "internshipLabel", value: "DigiMedia" },
 ];
 
 export function About() {
@@ -110,7 +110,7 @@ export function About() {
                   className="mx-auto mb-3 text-[var(--color-accent)]"
                 />
                 <p className="text-sm text-[var(--color-text-muted)] mb-1">
-                  {item.label}
+                  {item.label === "internshipLabel" ? t(item.label) : item.label}
                 </p>
                 <p className="font-medium">{item.value}</p>
               </motion.div>

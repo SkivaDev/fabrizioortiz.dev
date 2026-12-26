@@ -3,7 +3,7 @@ export const projects = [
     id: "clinica",
     color: "#0071e3",
     gradient: "from-blue-500/20 to-cyan-500/20",
-    tech: ["NestJS", "Next.js 15", "PostgreSQL", "Redis", "AWS S3", "Docker"],
+    tech: ["NestJS", "Next.js 16", "PostgreSQL", "Redis", "AWS S3", "Docker"],
     github: "https://github.com/SkivaDev/clinicaperu-backend",
     demo: "https://app.clinicaperu.org",
     featured: true,
@@ -44,5 +44,5 @@ export const projects = [
   },
 ];
 
-export const experienceItems = ["clinica", "corredor", "fakestore", "movieapp"];
+export const experienceItems = ["digimedia", "clinica", "corredor", "fakestore", "movieapp"];
 export const educationItems = ["utp", "platzi"];

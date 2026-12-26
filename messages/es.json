@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Fabrizio Ortiz | Full-Stack Developer",
-    "description": "Ingeniero de Software Junior especializado en desarrollo full-stack con TypeScript, NestJS y Next.js. Construyo soluciones web escalables y modernas."
+    "description": "Ingeniero de Software Junior, desarrollo full-stack con TypeScript, NestJS y Next.js. Prácticas en DigiMedia y un sistema propio en producción."
   },
   "nav": {
     "about": "Sobre mí",
@@ -14,7 +14,7 @@
     "greeting": "Hola, soy",
     "name": "Fabrizio Ortiz",
     "title": "Full-Stack Developer",
-    "description": "Ingeniero de Software especializado en construir aplicaciones web modernas, escalables y de alto rendimiento con TypeScript, NestJS y Next.js.",
+    "description": "Ingeniero de Software que construye aplicaciones web de principio a fin con TypeScript, NestJS y Next.js.",
     "cta": {
       "projects": "Ver Proyectos",
       "contact": "Contáctame",
@@ -23,9 +23,10 @@
   },
   "about": {
     "title": "Sobre mí",
-    "paragraph1": "Soy un Ingeniero de Software Junior con más de 2 años de experiencia en el desarrollo de aplicaciones full-stack. Me apasiona crear soluciones web que no solo funcionen bien, sino que también ofrezcan una experiencia de usuario excepcional.",
-    "paragraph2": "He construido proyectos completos que integran autenticación segura, bases de datos relacionales, colas de procesamiento, almacenamiento en la nube y frontends modernos con React. Mi enfoque es desarrollar soluciones escalables, bien estructuradas y con código limpio.",
-    "paragraph3": "Actualmente busco mi primer empleo como Desarrollador Full-Stack Junior, donde pueda seguir creciendo profesionalmente y aportar valor desde el primer día."
+    "paragraph1": "Soy Ingeniero de Software, bachiller por la UTP. En mis prácticas en DigiMedia corregí errores de la web, desplegué cambios a staging y rediseñé por completo el sitio de la empresa.",
+    "paragraph2": "También construí Clínica Perú, un sistema de citas médicas que está en producción y que puedes probar: autenticación segura, base de datos relacional, colas de procesamiento, archivos en la nube y frontend en React.",
+    "paragraph3": "Busco mi primer empleo como Desarrollador Full-Stack Junior, con disponibilidad inmediata para aportar desde el primer día y seguir creciendo.",
+    "internshipLabel": "Prácticas"
   },
   "projects": {
     "title": "Proyectos Destacados",
@@ -41,10 +42,10 @@
         "features": [
           "Backend modular con 20+ módulos NestJS",
           "Autenticación robusta con JWT y Refresh Tokens",
-          "PostgreSQL + Prisma ORM con 13 entidades",
+          "PostgreSQL + Prisma ORM con 15 entidades",
           "Sistema asíncrono con BullMQ + Redis",
           "Almacenamiento con AWS S3",
-          "Frontend con Next.js 15 + React 19"
+          "Frontend con Next.js 16 + React 19"
         ]
       },
       "corredor": {
@@ -91,18 +92,31 @@
   "experience": {
     "title": "Experiencia",
     "subtitle": "Mi trayectoria profesional y académica",
-    "projectsTitle": "Proyectos",
+    "projectsTitle": "Experiencia y proyectos",
     "languages": {
       "title": "Idiomas",
       "spanish": "Español",
       "spanishLevel": "Nativo",
       "english": "Inglés",
-      "englishLevel": "Técnico Avanzado"
+      "englishLevel": "B1 · TOEIC certificado"
     },
     "items": {
+      "digimedia": {
+        "role": "Desarrollador Web (Practicante)",
+        "company": "DigiMedia (Neonhouseled S.A.C.)",
+        "period": "May 2026 - Set 2026",
+        "type": "Prácticas",
+        "bullets": {
+          "0": "Rediseñé por completo digimedia-marketing.com.",
+          "1": "Corregí errores de frontend y apoyé en backend.",
+          "2": "Integré ramas del equipo y desplegué a staging en Heroku.",
+          "3": "Mantuve las conexiones del chatbot en n8n (Facebook, Instagram y web).",
+          "4": "Optimicé el formato y peso de imágenes y recursos."
+        }
+      },
       "clinica": {
-        "role": "Desarrollador Full Stack & Arquitecto",
-        "company": "Clinica Peru",
+        "role": "Desarrollador Full Stack",
+        "company": "Clínica Perú",
         "period": "Ago 2025 - Dic 2025",
         "type": "Proyecto Personal"
       },
@@ -128,9 +142,9 @@
     "education": {
       "title": "Educación",
       "utp": {
-        "degree": "Ingeniería de Software",
+        "degree": "Bachiller en Ingeniería de Software",
         "institution": "Universidad Tecnológica del Perú",
-        "period": "2021 - 2025"
+        "period": "2021 - 2026"
       },
       "platzi": {
         "degree": "Desarrollador Web",
@@ -141,7 +155,7 @@
   },
   "skills": {
     "title": "Habilidades",
-    "subtitle": "Tecnologías y herramientas que domino",
+    "subtitle": "Tecnologías y herramientas con las que trabajo",
     "categories": {
       "languages": "Lenguajes de Programación",
       "frontend": "Frontend",

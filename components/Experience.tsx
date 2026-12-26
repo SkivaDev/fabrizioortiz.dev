@@ -76,6 +76,13 @@ export function Experience() {
                       <p className="text-sm text-[var(--color-text-muted)]">
                         {t(`items.${item}.period`)}
                       </p>
+                      {item === "digimedia" && (
+                        <ul className="mt-3 list-disc space-y-1 pl-4 text-sm text-[var(--color-text-secondary)]">
+                          {Object.keys(t.raw(`items.${item}.bullets`)).map((key) => (
+                            <li key={key}>{t(`items.${item}.bullets.${key}`)}</li>
+                          ))}
+                        </ul>
+                      )}
                     </div>
                   </motion.div>
                 ))}
