@@ -5,6 +5,7 @@ export const projects = [
     gradient: "from-blue-500/20 to-cyan-500/20",
     tech: ["NestJS", "Next.js 16", "PostgreSQL", "Redis", "AWS S3", "Docker"],
     github: "https://github.com/SkivaDev/clinicaperu-backend",
+    githubFrontend: "https://github.com/SkivaDev/clinicaperu-frontend",
     demo: "https://app.clinicaperu.org",
     featured: true,
     videoId: "6KO8qdocUvY",
@@ -27,7 +28,7 @@ export const projects = [
     gradient: "from-green-500/20 to-emerald-500/20",
     tech: ["NestJS", "Prisma", "JWT", "Docker", "Swagger"],
     github: "https://github.com/SkivaDev/Fake-Store-API",
-    demo: "#",
+    demo: "",
     featured: false,
     videoId: "",
     image: "", // Screenshot path

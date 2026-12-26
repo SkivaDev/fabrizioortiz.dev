@@ -178,27 +178,43 @@ export function Projects() {
                     </div>
 
                     {/* Actions */}
-                    <div className="flex gap-4">
-                      <motion.button
-                        onClick={() => handleOpenModal(project)}
+                    <div className="flex flex-wrap gap-4">
+                      <motion.a
+                        href={project.demo}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="btn btn-primary"
                         whileHover={{ scale: 1.02 }}
                         whileTap={{ scale: 0.98 }}
                       >
-                        <Play size={18} fill="currentColor" />
-                        {t("viewDemo") || "Ver detalles"}
-                      </motion.button>
-                      <motion.a
-                        href={project.github}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="btn btn-secondary"
-                        whileHover={{ scale: 1.02 }}
-                        whileTap={{ scale: 0.98 }}
-                      >
-                        <Github size={18} />
-                        {t("viewCode")}
+                        <ExternalLink size={18} />
+                        {t("viewDemo")}
                       </motion.a>
+                      {[
+                        { href: project.githubFrontend, label: "Frontend" },
+                        {
+                          href: project.github,
+                          label: project.githubFrontend
+                            ? "Backend"
+                            : t("viewCode"),
+                        },
+                      ].map(
+                        ({ href, label }) =>
+                          href && (
+                            <motion.a
+                              key={href}
+                              href={href}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="btn btn-secondary"
+                              whileHover={{ scale: 1.02 }}
+                              whileTap={{ scale: 0.98 }}
+                            >
+                              <Github size={18} />
+                              {label}
+                            </motion.a>
+                          )
+                      )}
                     </div>
                   </div>
                 </motion.div>
