@@ -12,6 +12,7 @@ interface Project {
   gradient: string;
   tech: string[];
   github: string;
+  githubFrontend?: string;
   demo: string;
   featured?: boolean;
   title: string;
@@ -191,16 +192,29 @@ export function ProjectModal({ isOpen, onClose, project }: ProjectModalProps) {
                       ))}
                     </div>
                   </div>
-                  <div className="flex gap-2 shrink-0">
-                    <a
-                      href={project.demo}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn btn-primary"
-                    >
-                      <ExternalLink size={18} />
-                      <span className="hidden sm:inline">Demo</span>
-                    </a>
+                  <div className="flex flex-wrap justify-end gap-2 shrink-0">
+                    {project.demo && (
+                      <a
+                        href={project.demo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-primary"
+                      >
+                        <ExternalLink size={18} />
+                        <span className="hidden sm:inline">Demo</span>
+                      </a>
+                    )}
+                    {project.githubFrontend && (
+                      <a
+                        href={project.githubFrontend}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-secondary"
+                      >
+                        <Github size={18} />
+                        <span className="hidden sm:inline">Frontend</span>
+                      </a>
+                    )}
                     <a
                       href={project.github}
                       target="_blank"
@@ -208,7 +222,9 @@ export function ProjectModal({ isOpen, onClose, project }: ProjectModalProps) {
                       className="btn btn-secondary"
                     >
                       <Github size={18} />
-                      <span className="hidden sm:inline">Code</span>
+                      <span className="hidden sm:inline">
+                        {project.githubFrontend ? "Backend" : "Code"}
+                      </span>
                     </a>
                   </div>
                 </div>
